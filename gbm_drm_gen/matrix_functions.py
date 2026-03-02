@@ -71,7 +71,7 @@ def trfind(point_assume_f, grid_points_list_f):
         grid_points_list_f[i3],
         point_assume_f,
     )
-    weights.sort()
+    #weights.sort()
     return weights[2], weights[1], weights[0], i1, i2, i3
 
 
